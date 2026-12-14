@@ -1,258 +1,225 @@
-<!DOCTYPE html>
+<!doctype html>
+<!--
+  Pascanu Dan Adrian — personal landing page.
+  Content (experience, projects, toolkit, contact) is taken from
+  Pascanu-Dan-Adrian-CV.pdf. Portrait: portrait.jpeg. Resume download:
+  Pascanu-Dan-Adrian-CV.pdf. Update those three files to update the page.
+-->
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Adrian Pascanu — Personal website</title>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pascanu Dan Adrian — UI Designer</title>
+<meta name="description" content="Pascanu Adrian is a UI designer in Galați, Romania. Nineteen years of web, mobile and product interfaces for pharmacy, fintech, fitness and automotive clients.">
+<meta name="theme-color" content="#EEEFEA">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Pascanu Adrian — UI Designer">
+<meta property="og:description" content="Nineteen years of interfaces: pharmacy tools, trading platforms, e-commerce and fintech forms. Galați, Romania.">
+<meta property="og:image" content="portrait.jpeg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="templatemo-621-luminary-style.css">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400..600&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-<svg class="grain" width="100%" height="100%">
-  <filter id="n"><feTurbulence type="fractalNoise" baseFrequency="0.65" numOctaves="5" stitchTiles="stitch"/><feColorMatrix type="saturate" values="0"/></filter>
-  <rect width="100%" height="100%" filter="url(#n)"/>
-</svg>
-<div class="atmosphere"></div>
-
-
-
-<!-- Mobile Menu -->
-<div class="mobile-menu" id="mobileMenu">
-  <div class="mobile-menu-inner">
-    <div class="mobile-menu-links">
-      <a href="#" class="mobile-menu-link" data-index="01">Home</a>
-      <a href="#features" class="mobile-menu-link" data-index="02">Features</a>
-      
-      <a href="#integrations" class="mobile-menu-link" data-index="05">Skills</a>
-      <a href="#cta" class="mobile-menu-link" data-index="07">Get Started</a>
-    </div>
-    <div class="mobile-menu-footer">
-      <a href="#">Privacy</a>
-      <a href="#">Terms</a>
-      <a href="#">Contact</a>
-    </div>
+<header class="site-head">
+  <div class="wrap head-in">
+    <a class="wordmark" href="#main">Pascanu Adrian<span aria-hidden="true">.</span></a>
+    <nav class="nav" aria-label="Primary">
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <a class="btn" href="Pascanu-Dan-Adrian-CV.pdf" download aria-label="Download my resume, PDF">
+      <svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 2.5v7.5M4.6 6.8 8 10.2l3.4-3.4M3 13.4h10"/></svg>
+      <span class="btn-long" aria-hidden="true">Download my resume</span>
+      <span class="btn-short" aria-hidden="true">Resume</span>
+    </a>
   </div>
-</div>
+</header>
 
+<main id="main">
 
+  <section class="hero">
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="status anim" style="--d:0ms"><span class="status-dot" aria-hidden="true"></span>Available for new work</p>
+        <h1>
+          <span class="mask"><span>Interfaces</span></span>
+          <span class="mask"><span>that feel</span></span>
+          <span class="mask"><span><em>inevitable</em><span class="period">.</span></span></span>
+        </h1>
+        <p class="lede anim" style="--d:280ms">With 19+ years of graphic design experience , I provide a wide range high quality UI designs to my customers. Using the latest trends with Figma, Adobe Photoshop and Illustrator.</p>
+        <p class="hero-meta anim" style="--d:330ms"><span>Galați, RO</span><span class="sep" aria-hidden="true">/</span><span>19+ years in design</span></p>
+      </div>
 
-
-
-<main class="main">
-
-  <!-- ═══ HERO ═══ -->
-  <section class="hero" id="hero">
-    <div class="hero-grid"></div>
-    
-    <h1>About<br><em>Me</em></h1>
-    <p class="hero-sub">
-      With 19+ years of graphic design experience , I provide a wide range high quality UI designs to my customers. 
-      Using the latest trends with Figma, Adobe Photoshop and Illustrator.
-    </p>
-    <div class="hero-ctas">
-      <a href="images/My CV2026.pdf" class="btn-primary">Download my CV</a>
-      <a href="#features" class="btn-secondary">Few Projects</a>
+      <figure class="portrait anim" style="--d:360ms">
+        <div class="portrait-frame">
+          <div class="portrait-fallback" aria-hidden="true">
+            <span class="monogram">P<span class="period">.</span></span>
+          </div>
+          <img class="portrait-img" src="portrait.jpeg" alt="Pascanu Dan Adrian" width="1792" height="1869" onerror="this.classList.add('is-missing')">
+        </div>
+        <figcaption class="portrait-cap"><span>Pascanu Adrian</span><span>Galați, RO</span></figcaption>
+      </figure>
     </div>
-    <div class="hero-metrics">
-      <div class="metric">
-        <div class="metric-value"><span class="counter" data-target="95.0" data-decimals="1">0.0</span><span>%</span></div>
-        <div class="metric-label">Respond time</div>
+  </section>
+
+  <section class="section work" id="work">
+    <div class="wrap">
+      <div class="sec-head">
+        <h2>Selected work</h2>
+        <p class="sec-note">Mostly client work, 2012–2026.<br>One of these is still a concept.</p>
       </div>
-      <div class="metric">
-        <div class="metric-value"><span class="counter" data-target="124" data-decimals="0">0</span><span>+</span></div>
-        <div class="metric-label">Clients</div>
-      </div>
-      <div class="metric">
-        <div class="metric-value"><span class="counter" data-target="900" data-decimals="0">0</span><span>+</span></div>
-        <div class="metric-label">Work Done</div>
+
+      <div class="work-list">
+        <article class="work-row">
+            <p class="work-meta"><span>Gefahrstoff-Program</span><span>Pharmacy software</span></p>
+            <div class="work-body">
+              <h3>Hazardous substances business app</h3>
+              <p>Gefahrstoff-Program is the comprehensive solution for managing hazardous materials in pharmacies and supports everyday operational questions. Developed in collaboration with experts, the software has proven its value.</p>
+            </div>
+            <button class="art" type="button" data-full="work/hazardous-full.jpg" data-alt="Gefahrstoff-Program interface preview" aria-label="Open full image: Hazardous materials, handled">
+              <img class="art-img" src="work/hazardous.jpg" alt="" width="800" height="474" loading="lazy" decoding="async">
+            </button>
+        </article>
+
+        <article class="work-row">
+            <p class="work-meta"><span>Latitude</span><span>Fintech · card forms</span></p>
+            <div class="work-body">
+              <h3>Modern Credit Card Verification &amp; Dispute Form UI</h3>
+              <p>Latitude is there for our customers through all life's moments — the big, the small, the planned and the unexpected. For now and in the future.</p>
+            </div>
+            <button class="art" type="button" data-full="work/modern-full.jpg" data-alt="Latitude card verification screens" aria-label="Open full image: Modern Credit Card Verification and Dispute Form UI">
+              <img class="art-img" src="work/modern.jpg" alt="" width="800" height="600" loading="lazy" decoding="async">
+            </button>
+        </article>
+
+        <article class="work-row">
+            <p class="work-meta"><span>Crossrope</span><span>Mobile · membership</span></p>
+            <div class="work-body">
+              <h3>Crossrope Premium</h3>
+              <p>Our library of over 3k+ workouts will help you lose weight, gain muscle, and improve your endurance. Plus, keep it fresh with bodyweight, dumbbell, and kettlebell exercises.</p>
+            </div>
+            <button class="art" type="button" data-full="work/crossrope-full.jpg" data-alt="Crossrope Premium app screens" aria-label="Open full image: Three thousand workouts, one next step">
+              <img class="art-img" src="work/crossrope.jpg" alt="" width="800" height="632" loading="lazy" decoding="async">
+            </button>
+        </article>
+
+        <article class="work-row">
+            <p class="work-meta"><span>AutoParts</span><span>Concept · dashboard</span></p>
+            <div class="work-body">
+              <h3>Autoparts</h3>
+              <p>A modern Auto Parts Dashboard concept created to improve inventory visibility and workflow efficiency in automotive retail and warehouse management. The interface combines clear analytics, stock monitoring, and supplier insights with a clean layout for a fast and seamless user experience.</p>
+            </div>
+            <button class="art" type="button" data-full="work/autoparts-full.jpg" data-alt="AutoParts dashboard screens" aria-label="Open full image: Stock you can actually see">
+              <img class="art-img" src="work/autoparts.jpg" alt="" width="800" height="632" loading="lazy" decoding="async">
+            </button>
+        </article>
       </div>
     </div>
   </section>
 
-  
-  </div>
-
-  <!-- ═══ FEATURES ═══ -->
-  <section class="section" id="features">
-
-    <div class="feature reveal">
-      <div class="feature-visual">
-        <img src="images/hazard.png" alt="Web Application">
+  <section class="section experience" id="experience">
+    <div class="wrap exp-grid">
+      <div class="exp-head">
+        <h2>Experience</h2>
+        <p class="sec-note">Month by month, 2012 to now.</p>
       </div>
-      <div class="feature-content">
-        <div class="feature-number">01</div>
-        <p class="section-tag">Web Application</p>
-        <h2 class="section-title">Hazardous substances<strong> business app</strong></h2>
-        <p class="section-body">
-          Gefahrstoff-Program is the comprehensive solution for managing hazardous 
-materials in pharmacies and supports everyday operational questions. 
-Developed in collaboration with experts, the software has proven its value.
-        </p>
-      </div>
+      <ol class="roles">
+        <li>
+          <p class="role-when"><span class="role-dot" aria-hidden="true"></span>2012–Present</p>
+          <div class="role-body">
+            <h3>Senior UI Designer / Graphic Designer</h3>
+            <p class="role-org">99designs and other clients · Freelance, remote</p>
+            <p class="role-note">Mobile apps, websites, e-commerce and branding, usually direct with the client, usually for years at a time.</p>
+          </div>
+        </li>
+        <li>
+          <p class="role-when"><span class="role-dot" aria-hidden="true"></span>Feb–Sep 2023</p>
+          <div class="role-body">
+            <h3>Senior UI Designer</h3>
+            <p class="role-org">CAPEX.com · Bucharest</p>
+            <p class="role-note">In-house UI for the trading platform's website and hybrid app, then the marketing team's banners, emails, business cards and print.</p>
+          </div>
+        </li>
+        <li>
+          <p class="role-when"><span class="role-dot" aria-hidden="true"></span>2014–2017</p>
+          <div class="role-body">
+            <h3>Lead Designer</h3>
+            <p class="role-org">ActiveDesign · Galați</p>
+            <p class="role-note">Ran 80% of the agency's projects: identities, print and marketing through to websites, PrestaShop templates and iOS and Android apps.</p>
+          </div>
+        </li>
+        <li>
+          <p class="role-when"><span class="role-dot" aria-hidden="true"></span>Jul–Sep 2016</p>
+          <div class="role-body">
+            <h3>Graphic Designer</h3>
+            <p class="role-org">SoundGoodMobile · Bucharest</p>
+            <p class="role-note">iOS and Android apps and mobile banners for the adult industry.</p>
+          </div>
+        </li>
+        <li>
+          <p class="role-when"><span class="role-dot" aria-hidden="true"></span>Apr–Jun 2014</p>
+          <div class="role-body">
+            <h3>Graphic Designer</h3>
+            <p class="role-org">Softimpera · Cluj-Napoca</p>
+            <p class="role-note">Websites, e-commerce templates and marketing assets.</p>
+          </div>
+        </li>
+      </ol>
     </div>
-
-    <div class="feature reverse reveal">
-      <div class="feature-visual">
-        <img src="images/modern.png" alt="Mobile Application">
-      </div>
-      <div class="feature-content">
-        <div class="feature-number">02</div>
-        <p class="section-tag">Mobile Application</p>
-        <h2 class="section-title">Modern Credit Card Verification <strong>& Dispute Form UI</strong></h2>
-        <p class="section-body">
-          Latitude is there for our customers through all life's moments - the big, 
-          the small, the planned and the unexpected. For now and in the future.
-        </p>
-      </div>
-    </div>
-
-    <div class="feature reveal">
-      <div class="feature-visual">
-        <img src="images/crossrope.png" alt="Mobile Application">
-      </div>
-      <div class="feature-content">
-        <div class="feature-number">03</div>
-        <p class="section-tag">Mobile Application</p>
-        <h2 class="section-title">Crossrope <strong>Premium</strong></h2>
-        <p class="section-body">
-          Our library of over 3k+ workouts will help you lose weight, gain muscle, and
-improve your endurance. Plus, keep it fresh with bodyweight, dumbbell, and
-kettlebell exercises.
-        </p>
-      </div>
-    </div>
-
-    <div class="feature reverse reveal">
-      <div class="feature-visual">
-        <img src="images/autoparts.png" alt="Web Application">
-      </div>
-      <div class="feature-content">
-        <div class="feature-number">04</div>
-        <p class="section-tag">Web Application</p>
-        <h2 class="section-title">Auto<strong>parts</strong></h2>
-        <p class="section-body">
-          A modern Auto Parts Dashboard concept created to improve inventory
-visibility and workflow efficiency in automotive retail and warehouse
-management. The interface combines clear analytics, stock monitoring, and
-supplier insights with a clean layout for a fast and seamless user experience.
-        </p>
-      </div>
-    </div>
-
   </section>
 
-  
+  <section class="caps-wrap">
+    <div class="wrap">
+      <ul class="caps">
+        <li><span>UI design</span>Web, mobile, hybrid apps</li>
+        <li><span>Interface detail</span>Forms, states, dashboards</li>
+        <li><span>Brand &amp; print</span>Banners, flyers, identity</li>
+        <li><span>Prototyping</span>Framer, clickable flows</li>
+        <li><span>Tooling</span>Figma, Photoshop, Illustrator</li>
+        <li><span>Marketing assets</span>Email, social, print</li>
+      </ul>
+    </div>
+  </section>
 
-
-  <!-- ═══ INTEGRATIONS ═══ -->
-  <section class="section section-center" id="integrations">
-    <p class="section-tag reveal">Skills</p>
-    <h2 class="section-title reveal reveal-d1">Connects to <strong>everything you use</strong></h2>
-    <p class="section-body reveal reveal-d2">Native integrations with the tools your team already depends on. No middleware required.</p>
-
-    <div class="integrations-grid reveal reveal-d3">
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.4 5.4 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65S8.93 17.38 9 18v4"/><path d="M9 18c-4.51 2-5-2-7-2"/></svg>
-        </div>
-        <div class="integration-name">GitHub</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><path d="M14 2v6h6"/></svg>
-        </div>
-        <div class="integration-name">Design</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="3" width="20" height="14" rx="2"/><path d="m22 5-10 7L2 5"/></svg>
-        </div>
-        <div class="integration-name">Gmail</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        </div>
-        <div class="integration-name">Slack</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M14.5 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7.5L14.5 2z"/><path d="M14 2v6h6"/></svg>
-        </div>
-        <div class="integration-name">UI</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
-        </div>
-        <div class="integration-name">Jira</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M3 3h18v18H3z"/><path d="M3 9h18M9 3v18"/></svg>
-        </div>
-        <div class="integration-name">Telegram</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><path d="m22 6-10 7L2 6"/></svg>
-        </div>
-        <div class="integration-name">Outlook</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M22 12h-4l-3 9L9 3l-3 9H2"/></svg>
-        </div>
-        <div class="integration-name">Vercel</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="8" rx="2"/><rect x="2" y="14" width="20" height="8" rx="2"/><circle cx="6" cy="6" r="1"/><circle cx="6" cy="18" r="1"/></svg>
-        </div>
-        <div class="integration-name">Ionos</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M18 20V10M12 20V4M6 20v-6"/></svg>
-        </div>
-        <div class="integration-name">Chat GPT</div>
-      </div>
-      <div class="integration-item">
-        <div class="integration-icon">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
-        </div>
-        <div class="integration-name">ANY HOSTING</div>
+  <section class="section contact" id="contact">
+    <div class="wrap">
+      <p class="status status-inv"><span class="status-dot" aria-hidden="true"></span>Available for new work</p>
+      <h2 class="cta-h">Have something that needs <em>designing properly?</em></h2>
+      <div class="contact-row">
+        <a class="email" href="mailto:adrianpascanu30@gmail.com">adrianpascanu30@gmail.com<svg class="ico" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 13 13 3M5.5 3H13v7.5"/></svg></a>
+        <ul class="elsewhere">
+          <li><a href="https://www.linkedin.com/in/adrianpascanu" rel="noreferrer">LinkedIn</a></li>
+          <li><a href="https://ro.pinterest.com/adipascanu/my-portfolio/" rel="noreferrer">Pinterest</a></li>
+          <li><a href="https://en.99designs.de/profiles/apascanu30" rel="noreferrer">99designs</a></li>
+        </ul>
       </div>
     </div>
   </section>
 
-  
-
-  
-
-  <!-- ═══ FOOTER CTA ═══ -->
-  <section class="footer-cta" id="cta">
-    
-    <div class="footer-ctas reveal reveal-d3">
-      <a href="images/My CV2026.pdf" class="btn-primary">Download my CV</a>
-      <a href="mailto:adrianpascanu30@gmail.com" class="btn-secondary">Talk to me</a>
+  <footer class="site-foot">
+    <div class="wrap foot-in">
+      <p>© 2026 Pascanu Adrian<span class="sep" aria-hidden="true">/</span>Galați, RO</p>
+      <p class="foot-type">Made with love, Adrian</p>
+      <p><a class="to-top" href="#main">Top<svg class="ico up" viewBox="0 0 16 16" aria-hidden="true"><path d="M8 13V3M3.5 7.5 8 3l4.5 4.5"/></svg></a></p>
     </div>
-
-    <div class="footer-bar reveal reveal-d4" style="margin-top: 80px;">
-      <div class="footer-brand">Adrian &mdash; Pascanu</div>
-      <div class="footer-links">
-        <a href="#">Privacy</a>
-        <a href="#">Terms</a>
-        <a href="#">Status</a>
-        
-      </div>
-    </div>
-  </section>
+  </footer>
 
 </main>
 
-<script src="templatemo-621-luminary-script.js"></script>
+<dialog class="lightbox" id="lightbox" aria-label="Project image">
+  <button class="lightbox-close" type="button" aria-label="Close image">
+    <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 4l8 8M12 4l-8 8"/></svg>
+  </button>
+</dialog>
+
+<script src="app.js"></script>
 </body>
 </html>
