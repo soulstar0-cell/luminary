@@ -51,3 +51,75 @@
     }
   });
 })();
+
+// Project estimate: base price x complexity x timeline, plus extra revisions.
+(() => {
+  const calc = document.querySelector(".calc");
+  if (!calc) return;
+
+  const priceOut = calc.querySelector("#calc-price");
+  const revOut = calc.querySelector("#revisions");
+  const stepButtons = calc.querySelectorAll("[data-step]");
+  const cta = calc.querySelector(".calc-cta");
+
+  const MIN = 1;
+  const MAX = 8;
+  const INCLUDED = 3;
+  const PER_REVISION = 30;
+  let revisions = INCLUDED;
+
+  const checked = (name) => calc.querySelector(`input[name="${name}"]:checked`);
+
+  // "Medium" for option rows, the visible text for the plain type tiles.
+  function labelOf(input) {
+    const face = input.closest(".opt").querySelector(".opt-face");
+    return (face.querySelector(".opt-t") || face).textContent.trim();
+  }
+
+  function update() {
+    const type = checked("project-type");
+    const complexity = checked("complexity");
+    const timeline = checked("timeline");
+    if (!type || !complexity || !timeline) return;
+
+    const base = Number(type.dataset.price);
+    const mult = Number(complexity.dataset.mult) * Number(timeline.dataset.mult);
+    const extra = (revisions - INCLUDED) * PER_REVISION;
+    const total = Math.max(120, Math.round((base * mult + extra) / 5) * 5);
+
+    priceOut.textContent = String(total);
+    revOut.textContent = String(revisions);
+
+    stepButtons.forEach((button) => {
+      button.disabled = Number(button.dataset.step) < 0 ? revisions <= MIN : revisions >= MAX;
+    });
+
+    if (cta) {
+      const body = [
+        `Project type: ${labelOf(type)}`,
+        `Complexity: ${labelOf(complexity)}`,
+        `Timeline: ${labelOf(timeline)}`,
+        `Revisions: ${revisions}`,
+      ].join("\n");
+
+      cta.href =
+        "https://mail.google.com/mail/?view=cm&fs=1" +
+        `&to=${encodeURIComponent("adrianpascanu30@gmail.com")}` +
+        `&su=${encodeURIComponent("Project estimate")}` +
+        `&body=${encodeURIComponent(body)}`;
+    }
+  }
+
+  calc.addEventListener("change", update);
+
+  calc.addEventListener("submit", (event) => event.preventDefault());
+
+  stepButtons.forEach((button) => {
+    button.addEventListener("click", () => {
+      revisions = Math.min(MAX, Math.max(MIN, revisions + Number(button.dataset.step)));
+      update();
+    });
+  });
+
+  update();
+})();
