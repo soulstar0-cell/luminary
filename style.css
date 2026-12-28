@@ -1,0 +1,132 @@
+:root{
+  --bg:#08080c; --panel:#101016; --panel2:#15151f; --line:#232330;
+  --text:#f4f4f6; --muted:#a1a1b3; --accent:#ff5c1a; --accent2:#7c5cff;
+  --radius:18px; --max:1120px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion: reduce){ html{scroll-behavior:auto} *{transition:none!important;animation:none!important} }
+body{margin:0;font-family:'Roboto',Arial,sans-serif;background:var(--bg);color:var(--text);line-height:1.6}
+button{font-family:inherit}
+a{color:inherit}
+:focus-visible{outline:2px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 24px}
+.btn{display:inline-flex;align-items:center;gap:8px;padding:12px 22px;border-radius:999px;font-weight:600;text-decoration:none;border:1px solid transparent;transition:transform .2s ease,background-color .2s ease,color .2s ease,border-color .2s ease}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.btn:active{transform:translateY(-1px) scale(.98)}
+.btn-primary{background:var(--accent);color:#fff}
+.btn-ghost{border-color:var(--line);color:var(--text);background:transparent}
+.eyebrow{text-transform:uppercase;letter-spacing:.14em;font-size:.78rem;font-weight:700;color:var(--accent);margin:0 0 14px}
+h1,h2,h3{line-height:1.12;margin:0 0 16px}
+h1{font-size:clamp(2.4rem,6vw,4rem);letter-spacing:-.02em}
+h2{font-size:clamp(1.8rem,4vw,2.6rem);letter-spacing:-.015em}
+p{color:var(--muted);margin:0 0 20px}
+/* Consistent vertical rhythm: every section gets the same generous padding,
+   so nothing sits cramped against its neighbour.
+   NOTE: sections also carry .wrap (padding:0 24px), and a class outranks an
+   element selector — so this must be section.wrap or the padding is lost. */
+section.wrap{padding:88px 24px}
+
+/* nav */
+header{position:sticky;top:0;z-index:10;background:rgba(8,8,12,.85);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+/* Compact button so it fits inside the header bar */
+header .btn{padding:8px 16px;font-size:.9rem;line-height:1.3}
+.logo{font-weight:800;font-size:1.15rem;text-decoration:none;display:flex;gap:10px;align-items:center}
+
+/* hero */
+.hero{text-align:center;padding:96px 0 88px;position:relative;overflow:hidden}
+.hero::before{content:"";position:absolute;inset:-40% 0 auto;height:600px;background:radial-gradient(600px 300px at 50% 0%,rgba(124,92,255,.28),transparent 70%),radial-gradient(500px 260px at 65% 10%,rgba(255,92,26,.22),transparent 70%);pointer-events:none}
+.hero p.lead{font-size:1.2rem;max-width:640px;margin:0 auto 32px;position:relative}
+.hero .cta-row{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;position:relative}
+@keyframes pulse{0%,100%{opacity:1}50%{opacity:.45}}
+.pill{display:inline-block;padding:6px 14px;border:1px solid #1e5c3a;border-radius:999px;font-size:.85rem;font-weight:300;color:#6fe3a1;margin-bottom:24px;background:#12291c;position:relative;animation:pulse 2s ease-in-out infinite}
+.pill::before{content:"";display:inline-block;width:8px;height:8px;border-radius:50%;background:#34d97b;margin-right:8px;vertical-align:middle}
+footer .pill{margin:0}
+.hero .fine{font-size:.85rem;margin:18px 0 0;position:relative}
+
+/* catalog mock — whole block animates in on load */
+@keyframes fadeUp{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:translateY(0)}}
+.mock{margin:56px auto 0;max-width:920px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:20px;overflow:hidden;text-align:left;box-shadow:0 40px 80px rgba(0,0,0,.5);position:relative;animation:fadeUp .8s ease-out both}
+/* 1fr | auto | 1fr keeps the title truly centered, dots pinned left */
+.mock-top{display:grid;grid-template-columns:1fr auto 1fr;align-items:center;padding:0 0 14px}
+.dots{display:flex;gap:7px}.dots i{width:10px;height:10px;border-radius:50%;background:#2c2c3a;display:block}
+
+/* Two placeholder images filling the catalog block */
+.mock-images{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.mock-images img{width:100%;height:auto;aspect-ratio:1/1;object-fit:cover;object-position:center;display:block;border-radius:12px;border:1px solid var(--line);background:var(--panel2)}
+@media (max-width:700px){ .mock-images{grid-template-columns:1fr} }
+
+/* jobs */
+.jobs-list{display:flex;flex-direction:column;gap:20px}
+.job{position:relative;display:flex;gap:24px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.job-icon{flex-shrink:0;width:48px;height:48px;border-radius:12px;background:var(--panel2);display:flex;align-items:center;justify-content:center}
+.job-icon svg{width:24px;height:24px}
+.job-body{min-width:0}
+.job-head{display:flex;align-items:baseline;gap:8px 20px}
+/* Reserve room so the title never runs under the pinned meta */
+.job-head{padding-right:290px}
+.job-head h3{margin:0;font-size:1.15rem;min-width:0}
+.job-company{color:var(--muted);font-weight:400}
+/* Pinned to the top-right of every card */
+.job-meta{position:absolute;top:28px;right:28px;color:var(--muted);font-size:.85rem;text-align:right;white-space:nowrap}
+.job-body p{margin:12px 0 0}
+.job-head .job-meta{margin:0}
+@media (max-width:800px){
+  .job-head{padding-right:0;flex-direction:column;gap:4px}
+  .job-meta{position:static;margin-left:auto;text-align:right}
+}
+
+/* features */
+.grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media (max-width:800px){ .grid3{grid-template-columns:1fr} }
+.feature{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:28px}
+.feature .icon{font-size:1.4rem;margin-bottom:14px}
+.feature .icon img{height:1.4em;width:auto;display:block}
+.icon-images{display:flex;align-items:center;gap:12px}
+.feature h3{font-size:1.1rem;margin-bottom:8px}
+.feature p{margin:0;font-size:.95rem}
+.center{text-align:center;max-width:640px;margin:0 auto 48px}
+.center p{margin-bottom:0}
+.center h2{margin-bottom:14px}
+
+/* Button hovers (site-wide, defined with .btn above):
+   ghost buttons get an orange border, primary buttons turn white. */
+.btn-ghost:hover{border-color:var(--accent)}
+.btn-primary:hover{background:#fff;color:#111}
+
+/* project estimate */
+.estimate-card{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:32px}
+.opt-group{border:0;margin:0 0 28px;padding:0}
+.opt-group legend,.opt-label{font-weight:600;font-size:.95rem;margin:0 0 14px;padding:0;color:var(--text)}
+.opt-label{margin-bottom:14px}
+.opt-row{display:grid;gap:12px}
+.opt-row-4{grid-template-columns:repeat(4,1fr)}
+.opt-row-3{grid-template-columns:repeat(3,1fr)}
+@media (max-width:700px){ .opt-row-4{grid-template-columns:repeat(2,1fr)} .opt-row-3{grid-template-columns:1fr} }
+.opt{background:var(--panel2);border:1px solid var(--line);border-radius:12px;color:var(--muted);padding:14px 16px;font:inherit;font-size:.95rem;text-align:left;cursor:pointer;transition:border-color .15s ease,color .15s ease,background .15s ease,transform .15s ease}
+.opt small{display:block;font-size:.8rem;margin-top:4px;color:inherit;opacity:.75}
+.opt:hover{border-color:var(--accent);color:var(--text);transform:translateY(-2px)}
+.opt:active{transform:scale(.96)}
+.opt.selected{background:var(--accent);border-color:transparent;color:#fff;font-weight:600;animation:optPop .3s ease}
+@keyframes optPop{0%{transform:scale(.94)}60%{transform:scale(1.04)}100%{transform:scale(1)}}
+.stepper{display:flex;justify-content:center;align-items:center;gap:16px}
+.step-btn{width:44px;height:44px;border-radius:50%;background:var(--panel2);border:1px solid var(--line);color:var(--text);font-size:1.2rem;cursor:pointer;line-height:1;transition:transform .2s ease,border-color .2s ease}
+.step-btn:hover{border-color:var(--accent);transform:translateY(-2px)}
+.step-btn:active{transform:scale(.9)}
+.step-btn:disabled{opacity:.35;cursor:default}
+.rev-value{min-width:88px;text-align:center;background:var(--panel2);border:1px solid var(--accent);border-radius:12px;padding:8px 12px}
+.rev-value b{display:block;font-size:1.15rem;line-height:1.2}
+.rev-value span{font-size:.75rem;color:var(--muted)}
+.estimate-result{background:var(--panel2);border:1px solid var(--line);border-radius:var(--radius);padding:36px 24px;text-align:center}
+.estimate-price{font-size:3.4rem;font-weight:800;line-height:1.1;display:inline-block}
+.estimate-price .currency{color:var(--accent)}
+/* .bump is re-triggered from JS every time the total changes */
+.estimate-price.bump{animation:pricePop .35s ease}
+.rev-value.bump{animation:pricePop .3s ease}
+@keyframes pricePop{0%{transform:scale(1)}40%{transform:scale(1.12)}100%{transform:scale(1)}}
+.estimate-result p{margin:10px 0 22px}
+
+footer{border-top:1px solid var(--line);padding:48px 0;color:var(--muted);font-size:.9rem}
+footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:16px}
+footer a{color:var(--muted);text-decoration:none;margin-left:20px}
